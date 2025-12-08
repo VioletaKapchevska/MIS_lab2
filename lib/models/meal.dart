@@ -5,6 +5,7 @@ class Meal {
   final String? instructions;
   final List<String>? ingredients;
   final String? youtubeLink;
+  bool isFavorite;
 
   Meal({
     required this.id,
@@ -13,6 +14,7 @@ class Meal {
     this.instructions,
     this.ingredients,
     this.youtubeLink,
+    this.isFavorite = false,
   });
 
   factory Meal.fromJson(Map<String, dynamic> json) {
